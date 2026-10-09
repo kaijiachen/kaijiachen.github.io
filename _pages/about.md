@@ -35,6 +35,8 @@ My research lies at the intersection of **robotics, control, and machine learnin
 In Spring 2025, I completed my Bachelor’s degree at Vanderbilt University, where I majored in Mechanical Engineering with a minor in Computer Science. During my undergraduate studies, I researched with Dr. Xiaoguang Dong at the [Miniature Robotics Lab](https://sites.google.com/view/donglab) and Dr. David Braun at the [Advanced Robotics & Control Lab](https://davidbraunrobotics.com). I also interned twice at Coloplast Corp. as an R&D Engineer, working on the design and development of medical devices.
 
 ## Recent News
+**2026**
+- **Oct 2026** – Poster Presentation at the Texas Colloquium on Distributed Learning 2026 (TL;DR) (Houston, TX)
 
 **2025**
 - **Aug 2025** – Started Ph.D. program in Mechanical Engineering at Rice University. (Houston, TX)
