@@ -36,6 +36,7 @@ In Spring 2025, I completed my Bachelor’s degree at Vanderbilt University, whe
 
 ## Recent News
 **2026**
+- **Dec 2026** – Passed Ph.D. Qualifying Exams (Dynamics and Controls) 
 - **Nov 2026** – Poster Presentation at the Ken Kennedy Institute's 40th Anniversary (Houston, TX)
 - **Oct 2026** – Poster Presentation at the Texas Colloquium on Distributed Learning 2026 (TL;DR) (Houston, TX)
 
